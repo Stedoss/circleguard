@@ -126,11 +126,11 @@ jobs:
         path: dist/Circleguard.app
 
 
-    # - name: Update Release
-    #   uses: ncipollo/release-action@v1.6.1
-    #   with:
-    #     artifacts: "dist/*.zip"
-    #     token: ${{ secrets.GITHUB_TOKEN }}
-    #     draft: true
-    #     allowUpdates: true
-    #     tag: ${{ github.event.inputs.version }}
+    - name: Update Release
+      uses: ncipollo/release-action@v1.6.1
+      with:
+        artifacts: "dist/*.zip"
+        token: ${{ secrets.GITHUB_TOKEN }}
+        draft: true
+        allowUpdates: true
+        tag: ${{ github.event.inputs.version }}
