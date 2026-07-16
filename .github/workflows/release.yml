@@ -97,7 +97,7 @@ jobs:
         tag: ${{ github.event.inputs.version }}
 
   build_mac:
-    runs-on: macos-latest
+    runs-on: macos-14
     name: Mac Build
     steps:
     - uses: actions/checkout@v7
