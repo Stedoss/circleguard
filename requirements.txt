@@ -1,10 +1,12 @@
 packaging==23.1
 slider==0.7.0
 circlevis==1.4.7
-circleguard==5.4.0
+circleguard
 matplotlib==3.6.2
 portalocker==2.2.1
 PyQt6==6.4.0
 PyQt6-Qt6==6.4.0
 psycopg2-binary==2.9.5
 numpy==1.26.4
+scipy==1.10.0
+ossapi==3.0.0
