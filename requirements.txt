@@ -1,8 +1,8 @@
-packaging
+packaging==23.1
 slider
 scipy==1.10.0
 circlevis
-circleguard
+circleguard==5.4.0
 matplotlib==3.6.2
 portalocker==2.2.1
 PyQt6==6.4.0
