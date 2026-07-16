@@ -1,5 +1,6 @@
 packaging
 slider
+scipy==1.10.0
 circlevis
 circleguard
 matplotlib==3.6.2
