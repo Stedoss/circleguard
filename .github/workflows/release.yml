@@ -1,6 +1,6 @@
 name: Create draft release
 
-on: 
+on:
   workflow_dispatch:
     inputs:
       version:
@@ -56,7 +56,7 @@ jobs:
 
   build_win_x86:
     # qt 6 doesn't provide prebuilt 32 bit binaries anymore. I'm not dealing with building qt from source right
-    # now, so I'm dropping support for 32 bit for now. Will direct users to v2.15.5, the last version to support 
+    # now, so I'm dropping support for 32 bit for now. Will direct users to v2.15.5, the last version to support
     # 32 bit (and the last version to use PyQt5).
     # https://forum.qt.io/topic/123609/why-is-there-no-32-bit-mingw-in-qt6-0-1/4
     if: ${{ false }}
@@ -126,11 +126,11 @@ jobs:
         path: dist/Circleguard.app
 
 
-    - name: Update Release
-      uses: ncipollo/release-action@v1.6.1
-      with:
-        artifacts: "dist/*.zip"
-        token: ${{ secrets.GITHUB_TOKEN }}
-        draft: true
-        allowUpdates: true
-        tag: ${{ github.event.inputs.version }}
+    # - name: Update Release
+    #   uses: ncipollo/release-action@v1.6.1
+    #   with:
+    #     artifacts: "dist/*.zip"
+    #     token: ${{ secrets.GITHUB_TOKEN }}
+    #     draft: true
+    #     allowUpdates: true
+    #     tag: ${{ github.event.inputs.version }}
